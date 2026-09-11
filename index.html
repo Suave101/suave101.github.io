@@ -1,105 +1,314 @@
 <!DOCTYPE html>
-<html>
-<title>W3.CSS Template</title>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-<link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<style>
-html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
-</style>
-<body class="w3-light-grey">
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alexander Doyle | Portfolio</title>
+  <!-- Tailwind CSS & DaisyUI CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-base-300 text-base-content antialiased scroll-smooth">
 
-<!-- Page Container -->
-<div class="w3-content w3-margin-top" style="max-width:1400px;">
-
-  <!-- The Grid -->
-  <div class="w3-row-padding">
-  
-    <!-- Left Column -->
-    <div class="w3-third">
-    
-      <div class="w3-white w3-text-grey w3-card-4">
-        <div class="w3-display-container">
-          <img src="photoOfMe.jpg" style="width:100%" alt="Avatar">
-          <div class="w3-display-bottomleft w3-container w3-text-white">
-            <h2>Alexander Doyle</h2>
-          </div>
-        </div>
-        <div class="w3-container">
-          <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-teal"></i>Fort Walton Beach, FL</p>
-          <p><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-teal"></i>greatalexander2025@gmail.com</p>
-          <p><i class="fa fa-phone fa-fw w3-margin-right w3-large w3-text-teal"></i>(850) 461-8034</p>
-          <hr>
-
-          <p class="w3-large"><b><i class="fa fa-asterisk fa-fw w3-margin-right w3-text-teal"></i>Programming Languages</b></p>
-          <p>Python</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-          </div>
-          <p>HTML, JavaScript, PHP, SQL, and CSS</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-          </div>
-          <p>Java</p>
-          <p>Batch, PowerShell Script, and Bash</p>
-        </div>
-      </div><br>
-
-    <!-- End Left Column -->
+  <!-- Navbar -->
+  <div class="navbar bg-base-100 sticky top-0 z-50 shadow-lg px-4 lg:px-12">
+    <div class="navbar-start">
+      <a class="btn btn-ghost text-xl font-bold tracking-wider">Alexander Doyle</a>
     </div>
-
-    <!-- Right Column -->
-    <div class="w3-twothird">
-
-      <div class="w3-container w3-card w3-white"></div>
-        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-certificate fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Education</h2>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>W3Schools.com</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Forever</h6>
-          <p>Web Development! All I need to know in one place</p>
-          <hr>
-        </div>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>London Business School</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2013 - 2015</h6>
-          <p>Master Degree</p>
-          <hr>
-        </div>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>School of Coding</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2010 - 2013</h6>
-          <p>Bachelor Degree</p><br>
-        </div>
-      </div>
-    
-      <div class="w3-container w3-card w3-white w3-margin-bottom">
-        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Work Experience</h2>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Front End Developer / w3schools.com</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Jan 2015 - <span class="w3-tag w3-teal w3-round">Current</span></h6>
-          <p>Lorem ipsum dolor sit amet. Praesentium magnam consectetur vel in deserunt aspernatur est reprehenderit sunt hic. Nulla tempora soluta ea et odio, unde doloremque repellendus iure, iste.</p>
-          <hr>
-        </div>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Web Developer / something.com</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Mar 2012 - Dec 2014</h6>
-          <p>Consectetur adipisicing elit. Praesentium magnam consectetur vel in deserunt aspernatur est reprehenderit sunt hic. Nulla tempora soluta ea et odio, unde doloremque repellendus iure, iste.</p>
-          <hr>
-        </div>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Graphic Designer / designsomething.com</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Jun 2010 - Mar 2012</h6>
-          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. </p><br>
-        </div>
-      </div>
-
-    <!-- End Right Column -->
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1 font-medium">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
     </div>
-    
-  <!-- End Grid -->
+    <div class="navbar-end gap-2">
+      <a href="https://github.com/Suave101" target="_blank" class="btn btn-ghost btn-circle">
+        <i data-lucide="github"></i>
+      </a>
+      <a href="https://linkedin.com/in/AlexanderDoyle29" target="_blank" class="btn btn-ghost btn-circle">
+        <i data-lucide="linkedin"></i>
+      </a>
+      <a href="mailto:ADoyle2025@my.fit.edu" class="btn btn-primary btn-sm rounded-lg">Contact Me</a>
+    </div>
   </div>
-  
-  <!-- End Page Container -->
-</div>
+
+  <!-- Hero Section -->
+  <section id="about" class="hero min-h-[80vh] bg-base-200 py-12">
+    <div class="hero-content text-center max-w-4xl flex-col">
+      <div class="avatar placeholder mb-4">
+        <div class="bg-neutral text-neutral-content rounded-full w-28 ring ring-primary ring-offset-base-100 ring-offset-2">
+          <span class="text-3xl font-bold">AD</span>
+        </div>
+      </div>
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Alexander Doyle</h1>
+      <p class="text-xl text-primary font-semibold">Computer Science & Computational Math @ Florida Tech</p>
+      <p class="py-4 text-base-content/80 max-w-2xl text-center leading-relaxed">
+        Software Engineer and AI Researcher specializing in cloud-native applications, machine learning domain generalization, and autonomous systems.
+      </p>
+      
+      <!-- Key Stats -->
+      <div class="stats stats-vertical sm:stats-horizontal shadow bg-base-100 my-4">
+        <div class="stat">
+          <div class="stat-title">GPA</div>
+          <div class="stat-value text-primary">4.00</div>
+          <div class="stat-desc">61 Earned Credits</div>
+        </div>
+        <div class="stat">
+          <div class="stat-title">Education</div>
+          <div class="stat-value text-lg">B.S. Computer Science</div>
+          <div class="stat-desc">Florida Institute of Technology</div>
+        </div>
+        <div class="stat">
+          <div class="stat-title">Graduation</div>
+          <div class="stat-value text-lg">Expected May 2029</div>
+          <div class="stat-desc">Dean's List / Phi Eta Sigma</div>
+        </div>
+      </div>
+
+      <div class="flex gap-4 mt-4">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="mailto:ADoyle2025@my.fit.edu" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="max-w-5xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold text-center mb-12">Engineering & Research Experience</h2>
+    
+    <ul class="timeline timeline-snap-icon max-md:timeline-compact timeline-vertical">
+      <!-- DS2 -->
+      <li>
+        <div class="timeline-middle">
+          <span class="badge badge-primary p-1"><i data-lucide="briefcase" class="w-4 h-4"></i></span>
+        </div>
+        <div class="timeline-start md:text-end mb-10 md:px-4">
+          <time class="font-mono italic text-sm opacity-70">May 2026 – Aug 2026</time>
+          <div class="text-lg font-bold">Software Engineer Intern</div>
+          <div class="text-sm text-primary font-semibold">DS2 | Niceville, FL</div>
+          <p class="mt-2 text-sm text-base-content/80">
+            Engineered cloud-native web apps using .NET Framework, React, and Azure Web Apps within an Agile/Scrum environment. Configured CI/CD deployment pipelines using Azure DevOps and managed Azure SQL backend databases.
+          </p>
+        </div>
+        <hr class="bg-primary" />
+      </li>
+
+      <!-- ASSIST Lab -->
+      <li>
+        <hr class="bg-primary" />
+        <div class="timeline-middle">
+          <span class="badge badge-primary p-1"><i data-lucide="flask-conical" class="w-4 h-4"></i></span>
+        </div>
+        <div class="timeline-end mb-10 md:px-4">
+          <time class="font-mono italic text-sm opacity-70">Sep 2025 – Present</time>
+          <div class="text-lg font-bold">Research Assistant</div>
+          <div class="text-sm text-primary font-semibold">ASSIST Lab (Florida Tech) | Melbourne, FL</div>
+          <p class="mt-2 text-sm text-base-content/80">
+            Investigating domain generalization in PyTorch computer vision models to prevent environmental degradation shifts. Formulating evaluation benchmarks for autonomous vehicle lane perception systems.
+          </p>
+        </div>
+        <hr class="bg-primary" />
+      </li>
+
+      <!-- Freelance Contractor -->
+      <li>
+        <hr class="bg-primary" />
+        <div class="timeline-middle">
+          <span class="badge badge-primary p-1"><i data-lucide="code-2" class="w-4 h-4"></i></span>
+        </div>
+        <div class="timeline-start md:text-end mb-10 md:px-4">
+          <time class="font-mono italic text-sm opacity-70">Apr 2020 – Present</time>
+          <div class="text-lg font-bold">Software Developer / Freelance Contractor</div>
+          <div class="text-sm text-primary font-semibold">Self-Employed | Remote</div>
+          <p class="mt-2 text-sm text-base-content/80">
+            Architect full-stack solutions using Python, React, Next.js, Node.js, and Supabase. Engineered real-time data-streaming applications (RTSP/WebSocket) and optical character recognition (OCR) engines.
+          </p>
+        </div>
+        <hr class="bg-primary" />
+      </li>
+
+      <!-- 3D Printer Technician -->
+      <li>
+        <hr class="bg-primary" />
+        <div class="timeline-middle">
+          <span class="badge badge-primary p-1"><i data-lucide="cpu" class="w-4 h-4"></i></span>
+        </div>
+        <div class="timeline-end mb-10 md:px-4">
+          <time class="font-mono italic text-sm opacity-70">May 2024 – Aug 2024</time>
+          <div class="text-lg font-bold">3D Printer Technician</div>
+          <div class="text-sm text-primary font-semibold">Navarre 3D Printing | Navarre, FL</div>
+          <p class="mt-2 text-sm text-base-content/80">
+            Diagnosed/repaired hardware and compiled custom Klipper firmware to optimize print speeds, movement accuracy, and thermal control.
+          </p>
+        </div>
+        <hr class="bg-primary" />
+      </li>
+
+      <!-- Drone Team Challenge -->
+      <li>
+        <hr class="bg-primary" />
+        <div class="timeline-middle">
+          <span class="badge badge-primary p-1"><i data-lucide="navigation" class="w-4 h-4"></i></span>
+        </div>
+        <div class="timeline-start md:text-end mb-10 md:px-4">
+          <time class="font-mono italic text-sm opacity-70">Jun 2020 – Dec 2023</time>
+          <div class="text-lg font-bold">Director of Autonomous UAV Development</div>
+          <div class="text-sm text-primary font-semibold">Drone Team Challenge | Fort Walton Beach, FL</div>
+          <p class="mt-2 text-sm text-base-content/80">
+            Designed and taught curriculum on Python flight automation, fiducial tracking, and autonomous drone swarms for 500+ students.
+          </p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="bg-base-200 py-16">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-10">Technical Skills & Expertise</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Languages -->
+        <div class="card bg-base-100 shadow-md border border-base-300">
+          <div class="card-body">
+            <h3 class="card-title text-primary"><i data-lucide="code"></i> Languages</h3>
+            <div class="flex flex-wrap gap-2 mt-2">
+              <span class="badge badge-neutral">Python</span>
+              <span class="badge badge-neutral">C++</span>
+              <span class="badge badge-neutral">C</span>
+              <span class="badge badge-neutral">Java</span>
+              <span class="badge badge-neutral">TypeScript</span>
+              <span class="badge badge-neutral">JavaScript</span>
+              <span class="badge badge-neutral">Rust</span>
+              <span class="badge badge-neutral">SQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="card bg-base-100 shadow-md border border-base-300">
+          <div class="card-body">
+            <h3 class="card-title text-primary"><i data-lucide="layers"></i> Frameworks</h3>
+            <div class="flex flex-wrap gap-2 mt-2">
+              <span class="badge badge-neutral">PyTorch</span>
+              <span class="badge badge-neutral">React.js</span>
+              <span class="badge badge-neutral">Next.js</span>
+              <span class="badge badge-neutral">Node.js</span>
+              <span class="badge badge-neutral">.NET Framework</span>
+              <span class="badge badge-neutral">Flask</span>
+              <span class="badge badge-neutral">REST APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cloud & DevOps -->
+        <div class="card bg-base-100 shadow-md border border-base-300">
+          <div class="card-body">
+            <h3 class="card-title text-primary"><i data-lucide="cloud"></i> Cloud & DevOps</h3>
+            <div class="flex flex-wrap gap-2 mt-2">
+              <span class="badge badge-neutral">Azure DevOps</span>
+              <span class="badge badge-neutral">Azure Web Apps</span>
+              <span class="badge badge-neutral">Azure SQL</span>
+              <span class="badge badge-neutral">Docker</span>
+              <span class="badge badge-neutral">GitHub Actions</span>
+              <span class="badge badge-neutral">Vercel</span>
+              <span class="badge badge-neutral">Supabase</span>
+              <span class="badge badge-neutral">Redis</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools & Embedded -->
+        <div class="card bg-base-100 shadow-md border border-base-300">
+          <div class="card-body">
+            <h3 class="card-title text-primary"><i data-lucide="wrench"></i> Tools & Hardware</h3>
+            <div class="flex flex-wrap gap-2 mt-2">
+              <span class="badge badge-neutral">Linux (WSL)</span>
+              <span class="badge badge-neutral">Klipper Firmware</span>
+              <span class="badge badge-neutral">ROS / UAV</span>
+              <span class="badge badge-neutral">Monaco SDK</span>
+              <span class="badge badge-neutral">Fusion 360</span>
+              <span class="badge badge-neutral">WebSocket</span>
+              <span class="badge badge-neutral">RTSP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="max-w-5xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold text-center mb-10">Featured Technical Projects</h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Project 1 -->
+      <div class="card bg-base-100 shadow-xl border border-base-200">
+        <div class="card-body">
+          <h3 class="card-title text-lg font-bold">Distribution Shift Lane Perception</h3>
+          <p class="text-xs text-primary font-mono mb-2">PyTorch • Computer Vision • Python</p>
+          <p class="text-sm text-base-content/80">
+            A deep learning CV framework benchmarking autonomous vehicle perception models against out-of-distribution environmental shifts at ASSIST Lab.
+          </p>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="card bg-base-100 shadow-xl border border-base-200">
+        <div class="card-body">
+          <h3 class="card-title text-lg font-bold">Automated Hangman Solver</h3>
+          <p class="text-xs text-primary font-mono mb-2">Java • Genetic Algorithms • Data Structures</p>
+          <p class="text-sm text-base-content/80">
+            Designed an automated solver optimized for high accuracy, rapid execution speed, and minimal memory usage on partial string inputs.
+          </p>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="card bg-base-100 shadow-xl border border-base-200">
+        <div class="card-body">
+          <h3 class="card-title text-lg font-bold">Emerald Horizons Booking Engine</h3>
+          <p class="text-xs text-primary font-mono mb-2">Node.js • Supabase SQL • Bootstrap</p>
+          <p class="text-sm text-base-content/80">
+            Full-stack booking engine featuring dynamic real-time room availability querying via Supabase backend architecture.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer footer-center p-10 bg-base-100 text-base-content rounded border-t border-base-300">
+    <div class="grid grid-flow-col gap-4">
+      <a href="#about" class="link link-hover">About</a>
+      <a href="#experience" class="link link-hover">Experience</a>
+      <a href="#skills" class="link link-hover">Skills</a>
+      <a href="#projects" class="link link-hover">Projects</a>
+    </div>
+    <div>
+      <div class="grid grid-flow-col gap-4">
+        <a href="https://github.com/Suave101" target="_blank" class="btn btn-ghost btn-circle">
+          <i data-lucide="github"></i>
+        </a>
+        <a href="https://linkedin.com/in/AlexanderDoyle29" target="_blank" class="btn btn-ghost btn-circle">
+          <i data-lucide="linkedin"></i>
+        </a>
+        <a href="mailto:ADoyle2025@my.fit.edu" class="btn btn-ghost btn-circle">
+          <i data-lucide="mail"></i>
+        </a>
+      </div>
+    </div>
+    <div>
+      <p>Alexander Doyle • Melbourne, FL • (850) 461-8034</p>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
 </body>
 </html>
