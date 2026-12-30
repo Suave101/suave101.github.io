@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Alexander Doyle | Portfolio</title>
+  <meta name="description" content="Alexander Doyle: Computer Science student at Florida Tech working on trustworthy, efficient, and verifiable AI for autonomous and aerospace systems." />
   <!-- Tailwind CSS & DaisyUI CDN -->
   <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -47,7 +48,7 @@
       <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Alexander Doyle</h1>
       <p class="text-xl text-primary font-semibold">Computer Science & Computational Math @ Florida Tech</p>
       <p class="py-4 text-base-content/80 max-w-2xl text-center leading-relaxed">
-        Software Engineer and AI Researcher specializing in cloud-native applications, machine learning domain generalization, and autonomous systems.
+        Software engineer and researcher working on trustworthy, efficient, and verifiable AI for autonomous and aerospace systems.
       </p>
       
       <!-- Key Stats -->
@@ -55,7 +56,7 @@
         <div class="stat">
           <div class="stat-title">GPA</div>
           <div class="stat-value text-primary">4.00</div>
-          <div class="stat-desc">61 Earned Credits</div>
+          <div class="stat-desc">80 Earned Credits</div>
         </div>
         <div class="stat">
           <div class="stat-title">Education</div>
@@ -108,7 +109,7 @@
           <div class="text-lg font-bold">Research Assistant</div>
           <div class="text-sm text-primary font-semibold">ASSIST Lab (Florida Tech) | Melbourne, FL</div>
           <p class="mt-2 text-sm text-base-content/80">
-            Investigating domain generalization in PyTorch computer vision models to prevent environmental degradation shifts. Formulating evaluation benchmarks for autonomous vehicle lane perception systems.
+            Quantify out-of-distribution shifts across automotive and aerospace datasets to evaluate model robustness. Develop training-free compression methods for neural networks and apply formal verification to the compressed models. Model high-assurance architectures in AADL + AGREE, and lead training for students in safety-critical modeling.
           </p>
         </div>
         <hr class="bg-primary" />
@@ -227,11 +228,13 @@
           <div class="card-body">
             <h3 class="card-title text-primary"><i data-lucide="wrench"></i> Tools & Hardware</h3>
             <div class="flex flex-wrap gap-2 mt-2">
-              <span class="badge badge-neutral">Linux (WSL)</span>
+              <span class="badge badge-neutral">Linux / SLURM</span>
+              <span class="badge badge-neutral">Soar</span>
+              <span class="badge badge-neutral">UAV Systems</span>
+              <span class="badge badge-neutral">AADL + AGREE</span>
               <span class="badge badge-neutral">Klipper Firmware</span>
-              <span class="badge badge-neutral">ROS / UAV</span>
-              <span class="badge badge-neutral">Monaco SDK</span>
-              <span class="badge badge-neutral">Fusion 360</span>
+              <span class="badge badge-neutral">Monaco Editor</span>
+              <span class="badge badge-neutral">Fusion 360 / Inventor</span>
               <span class="badge badge-neutral">WebSocket</span>
               <span class="badge badge-neutral">RTSP</span>
             </div>
@@ -245,37 +248,70 @@
   <section id="projects" class="max-w-5xl mx-auto px-4 py-16">
     <h2 class="text-3xl font-bold text-center mb-10">Featured Technical Projects</h2>
     
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <!-- Project 1 -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="card bg-base-100 shadow-xl border border-base-200">
+        <div class="card-body">
+          <h3 class="card-title text-lg font-bold">SysMod Studio</h3>
+          <p class="text-xs text-primary font-mono mb-2 grow-0">Electron • React • TypeScript</p>
+          <p class="text-sm text-base-content/80">Desktop app that helps FIRST Robotics teams model their robot, check its wiring, and export starter robot code and AADL. Created and lead-developed with contributors.</p>
+          <div class="card-actions mt-4">
+            <a href="https://github.com/Suave101/SysMod" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="SysMod Studio: Code">Code</a>
+            <a href="https://sysmod-studio.readthedocs.io/en/latest/" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="SysMod Studio: Docs">Docs</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-xl border border-base-200">
+        <div class="card-body">
+          <h3 class="card-title text-lg font-bold">Rusty-Soar</h3>
+          <p class="text-xs text-primary font-mono mb-2 grow-0">Rust • Kani • Cognitive Architecture</p>
+          <p class="text-sm text-base-content/80">A Rust port of the Soar cognitive architecture, built so that properties of agents can be formally proven. In active development; proofs are in progress.</p>
+          <div class="card-actions mt-4">
+            <a href="https://github.com/Suave101/Rusty-Soar" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="Rusty-Soar: Code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-xl border border-base-200">
+        <div class="card-body">
+          <h3 class="card-title text-lg font-bold">WOSATE</h3>
+          <p class="text-xs text-primary font-mono mb-2 grow-0">JavaScript • AADL • Z3</p>
+          <p class="text-sm text-base-content/80">An AADL workbench that runs entirely in the browser, with a language server, editable diagrams, and AGREE analysis. Built with the ASSIST Lab.</p>
+          <div class="card-actions mt-4">
+            <a href="https://suave101.github.io/WOSATE/" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="WOSATE: Open app">Open app</a>
+            <a href="https://github.com/Suave101/WOSATE" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="WOSATE: Code">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-xl border border-base-200">
+        <div class="card-body">
+          <h3 class="card-title text-lg font-bold">Pumping Llama</h3>
+          <p class="text-xs text-primary font-mono mb-2 grow-0">TypeScript • Automata Theory • Education</p>
+          <p class="text-sm text-base-content/80">An interactive automata theory textbook. Labs respond to a wrong answer with a string that proves it wrong.</p>
+          <div class="card-actions mt-4">
+            <a href="https://pumping-llama.vercel.app" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="Pumping Llama: Open app">Open app</a>
+            <a href="https://github.com/Suave101/PumpingLlama" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="Pumping Llama: Code">Code</a>
+          </div>
+        </div>
+      </div>
+
       <div class="card bg-base-100 shadow-xl border border-base-200">
         <div class="card-body">
           <h3 class="card-title text-lg font-bold">Distribution Shift Lane Perception</h3>
-          <p class="text-xs text-primary font-mono mb-2">PyTorch • Computer Vision • Python</p>
-          <p class="text-sm text-base-content/80">
-            A deep learning CV framework benchmarking autonomous vehicle perception models against out-of-distribution environmental shifts at ASSIST Lab.
-          </p>
+          <p class="text-xs text-primary font-mono mb-2 grow-0">PyTorch • Computer Vision • Python</p>
+          <p class="text-sm text-base-content/80">A deep learning framework at the ASSIST Lab that benchmarks autonomous vehicle perception models against out-of-distribution shifts.</p>
+          <div class="card-actions mt-4">
+            <a href="https://github.com/Suave101/Distribution-Shift-Lane-Perception" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="Distribution Shift Lane Perception: Code">Code</a>
+          </div>
         </div>
       </div>
 
-      <!-- Project 2 -->
       <div class="card bg-base-100 shadow-xl border border-base-200">
         <div class="card-body">
-          <h3 class="card-title text-lg font-bold">Automated Hangman Solver</h3>
-          <p class="text-xs text-primary font-mono mb-2">Java • Genetic Algorithms • Data Structures</p>
-          <p class="text-sm text-base-content/80">
-            Designed an automated solver optimized for high accuracy, rapid execution speed, and minimal memory usage on partial string inputs.
-          </p>
-        </div>
-      </div>
-
-      <!-- Project 3 -->
-      <div class="card bg-base-100 shadow-xl border border-base-200">
-        <div class="card-body">
-          <h3 class="card-title text-lg font-bold">Emerald Horizons Booking Engine</h3>
-          <p class="text-xs text-primary font-mono mb-2">Node.js • Supabase SQL • Bootstrap</p>
-          <p class="text-sm text-base-content/80">
-            Full-stack booking engine featuring dynamic real-time room availability querying via Supabase backend architecture.
-          </p>
+          <h3 class="card-title text-lg font-bold">Phalanx</h3>
+          <p class="text-xs text-primary font-mono mb-2 grow-0">Next.js • TypeScript • Supabase</p>
+          <p class="text-sm text-base-content/80">Browser-based 3D design software for marching bands, with webcam motion capture. In closed beta since December 2026.</p>
         </div>
       </div>
     </div>
