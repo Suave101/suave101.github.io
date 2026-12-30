@@ -1,350 +1,120 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alexander Doyle | Portfolio</title>
-  <meta name="description" content="Alexander Doyle: Computer Science student at Florida Tech working on trustworthy, efficient, and verifiable AI for autonomous and aerospace systems." />
-  <!-- Tailwind CSS & DaisyUI CDN -->
-  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <meta name="description" content="Alexander Doyle: Computer Science student at Florida Tech working on trustworthy, efficient, and verifiable AI for autonomous and aerospace systems.">
+  <meta name="theme-color" content="#0C0B0F">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&amp;family=Cinzel:wght@700&amp;display=swap">
+  <style>
+:root{--ink:#0C0B0F;--ivory:#F0EEE9;--brass:#D4AF37;--panel:#15131A;--line:#3B3426;--muted:#BBB6AD;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--ivory);font:400 17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--brass)}h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--ivory);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.label,nav a,.btn,.stack,time,dt{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.14em}
+h1,h2,h3,dd b{font-family:Cinzel,"Times New Roman",serif;font-weight:700;line-height:1.2}
+header{position:sticky;top:0;z-index:5;background:var(--ink);border-bottom:1px solid var(--brass);box-shadow:0 4px 0 var(--ink),0 5px 0 var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding:12px 0}
+.name{font:700 19px Cinzel,serif;color:var(--ivory);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}nav a{font-size:15px;color:var(--muted);text-decoration:none;padding:4px 0}nav a:hover{color:var(--brass)}
+.hero{position:relative;overflow:hidden;text-align:center;padding:72px 0 80px;border-bottom:1px solid var(--line)}
+.hero .wrap{position:relative}.sun{position:absolute;inset:0;width:100%;height:100%;opacity:.17}
+.mono{width:136px;height:136px}h1{font-size:clamp(34px,7vw,66px);margin:22px 0 10px}
+.hero .label{color:var(--brass);font-size:18px}.hero p.lead{max-width:640px;margin:18px auto 0;font-size:19px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);margin:38px auto 0;max-width:860px;background:var(--ink);border:1px solid var(--brass);outline:1px solid var(--line);outline-offset:5px}
+dl div{padding:20px 14px}dl div+div{border-left:1px solid var(--line)}dt{font-size:14px;color:var(--muted)}dd{margin:4px 0 0;font-size:15px;color:var(--muted)}dd b{display:block;font-size:20px;color:var(--brass)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.hero .actions{justify-content:center;margin-top:36px}
+.btn{display:inline-block;font-size:15px;line-height:1.3;padding:11px 20px;border:1px solid var(--brass);color:var(--brass);text-decoration:none;background:var(--ink)}
+.btn:hover,.btn.solid{background:var(--brass);color:var(--ink)}.btn.solid:hover{background:var(--ivory);border-color:var(--ivory)}
+section.s{padding:76px 0}section.alt{background:var(--panel);border-block:1px solid var(--line)}
+h2{text-align:center;font-size:clamp(25px,4vw,36px)}
+.rule{display:flex;align-items:center;gap:12px;width:220px;margin:16px auto 44px}.rule:before,.rule:after{content:"";flex:1;height:4px;border-block:1px solid var(--brass)}.rule i{width:10px;height:10px;background:var(--brass);transform:rotate(45deg)}
+.flag{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--brass);outline:1px solid var(--line);outline-offset:6px;background:var(--ink)}
+.flag .art{display:grid;place-items:center;background:#0A0912;border-right:1px solid var(--line)}.flag img{display:block;width:100%;height:auto}
+.flag .copy{padding:38px}.flag h3{font-size:clamp(25px,3.4vw,34px);margin:8px 0 14px}.flag .label{color:var(--brass);font-size:15px}
+.flag .stack{margin-top:18px}.stack{font-size:14px;color:var(--brass);letter-spacing:.08em}
+.jobs{max-width:860px;margin:auto;border-left:1px solid var(--brass)}.jobs li{position:relative;padding:0 0 38px 34px}.jobs li:last-child{padding-bottom:0}
+.jobs li:before{content:"";position:absolute;left:-6px;top:9px;width:11px;height:11px;background:var(--brass);transform:rotate(45deg)}
+time{font-size:15px;color:var(--muted)}.jobs h3{font-size:21px}.org{color:var(--brass);font-weight:600}.jobs p:last-child,.card p:not(.stack){color:var(--muted)}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(2,1fr)}
+.card{display:flex;flex-direction:column;padding:28px;background:var(--panel);border:1px solid var(--line);border-top:3px double var(--brass)}.alt .card{background:var(--ink)}
+.card h3{font-size:20px;margin-bottom:8px}.card .stack{margin-bottom:12px}.card .actions{margin-top:auto;padding-top:22px}
+.projects .card:last-child:nth-child(odd){grid-column:1/-1}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.tags li{padding:3px 11px;border:1px solid var(--line);font-size:15px}
+footer{border-top:1px solid var(--brass);text-align:center;padding:42px 0;color:var(--muted)}footer .actions{justify-content:center;margin:0 0 22px}
+@media(max-width:760px){.flag{grid-template-columns:1fr}.flag .art{border-right:0;border-bottom:1px solid var(--line)}.flag .copy{padding:26px}.grid,dl{grid-template-columns:1fr}dl div+div{border-left:0;border-top:1px solid var(--line)}.hero{padding:48px 0 60px}section.s{padding:56px 0}header{position:static}html{scroll-padding-top:16px}nav{gap:4px 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
-<body class="bg-base-300 text-base-content antialiased scroll-smooth">
-
-  <!-- Navbar -->
-  <div class="navbar bg-base-100 sticky top-0 z-50 shadow-lg px-4 lg:px-12">
-    <div class="navbar-start">
-      <a class="btn btn-ghost text-xl font-bold tracking-wider">Alexander Doyle</a>
-    </div>
-    <div class="navbar-center hidden lg:flex">
-      <ul class="menu menu-horizontal px-1 font-medium">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-      </ul>
-    </div>
-    <div class="navbar-end gap-2">
-      <a href="https://github.com/Suave101" target="_blank" class="btn btn-ghost btn-circle">
-        <i data-lucide="github"></i>
-      </a>
-      <a href="https://linkedin.com/in/AlexanderDoyle29" target="_blank" class="btn btn-ghost btn-circle">
-        <i data-lucide="linkedin"></i>
-      </a>
-      <a href="mailto:ADoyle2025@my.fit.edu" class="btn btn-primary btn-sm rounded-lg">Contact Me</a>
-    </div>
-  </div>
-
-  <!-- Hero Section -->
-  <section id="about" class="hero min-h-[80vh] bg-base-200 py-12">
-    <div class="hero-content text-center max-w-4xl flex-col">
-      <div class="avatar placeholder mb-4">
-        <div class="bg-neutral text-neutral-content rounded-full w-28 ring ring-primary ring-offset-base-100 ring-offset-2">
-          <span class="text-3xl font-bold">AD</span>
+<body>
+  <header><div class="wrap">
+    <a class="name" href="#about">Alexander Doyle</a>
+    <nav aria-label="Main"><a href="#phalanx">Phalanx</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <main>
+    <section id="about" class="hero"><svg class="sun" aria-hidden="true" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice"><g fill="none" stroke="#D4AF37"><path d="M600 640L1694 525"/><path d="M600 640L1672 393"/><path d="M600 640L1634 264"/><path d="M600 640L1580 141"/><path d="M600 640L1512 25"/><path d="M600 640L1430 -82"/><path d="M600 640L1336 -177"/><path d="M600 640L1231 -261"/><path d="M600 640L1116 -331"/><path d="M600 640L994 -387"/><path d="M600 640L866 -427"/><path d="M600 640L734 -452"/><path d="M600 640L600 -460"/><path d="M600 640L466 -452"/><path d="M600 640L334 -427"/><path d="M600 640L206 -387"/><path d="M600 640L84 -331"/><path d="M600 640L-31 -261"/><path d="M600 640L-136 -177"/><path d="M600 640L-230 -82"/><path d="M600 640L-312 25"/><path d="M600 640L-380 141"/><path d="M600 640L-434 264"/><path d="M600 640L-472 393"/><path d="M600 640L-494 525"/><circle cx="600" cy="640" r="250"/><circle cx="600" cy="640" r="262"/><circle cx="600" cy="640" r="470"/></g></svg><div class="wrap">
+      <svg class="mono" viewBox="0 0 160 160" role="img" aria-label="AD monogram"><g fill="none" stroke="#D4AF37"><path fill="#0C0B0F" stroke-width="2.5" d="M48 4H112V16H132V28H144V48H156V112H144V132H132V144H112V156H48V144H28V132H16V112H4V48H16V28H28V16H48Z"/><path stroke-width="1" d="M80 14L146 80L80 146L14 80Z"/></g><text x="80" y="97" text-anchor="middle" fill="#D4AF37" font-size="46" font-weight="700" font-family="Cinzel,serif">AD</text></svg>
+      <h1>Alexander Doyle</h1>
+      <p class="label">Computer Science &amp; Computational Math @ Florida Tech</p>
+      <p class="lead">Software engineer and researcher working on trustworthy, efficient, and verifiable AI for autonomous and aerospace systems.</p>
+      <dl>
+        <div><dt>GPA</dt><dd><b>4.00</b>80 Earned Credits</dd></div>
+        <div><dt>Education</dt><dd><b>B.S. Computer Science</b>Florida Institute of Technology</dd></div>
+        <div><dt>Graduation</dt><dd><b>Expected May 2029</b>Dean's List / Phi Eta Sigma</dd></div>
+      </dl>
+      <div class="actions"><a class="btn solid" href="#projects">View Projects</a><a class="btn" href="#contact">Get in Touch</a></div>
+    </div></section>
+    <section class="s"><div class="wrap">
+      <h2 id="phalanx"><span>Flagship Product</span></h2><div class="rule" aria-hidden="true"><i></i></div>
+      <article class="flag">
+        <div class="art"><img src="phalanx.png" width="1200" height="630" alt="Phalanx logo"></div>
+        <div class="copy">
+          <p class="label">Phalanx • Closed beta</p>
+          <h3>Drill that marches to your music.</h3>
+          <p>Phalanx lets marching band designers write drill on a true-to-scale 3D field, sync every count to the music, and print dot sheets performers can read. It all runs in the browser. I designed and built it, from the 3D editor and webcam motion capture to accounts and payments.</p>
+          <p class="stack">Next.js • TypeScript • Three.js • Supabase • Stripe • Cloudflare</p>
+          <div class="actions"><a class="btn solid" href="https://www.phalanxdrill.com" target="_blank" rel="noopener">Visit Phalanx</a><a class="btn" href="https://www.phalanxdrill.com/view/demo" target="_blank" rel="noopener">See a demo dot book</a></div>
         </div>
+      </article>
+    </div></section>
+    <section class="s alt"><div class="wrap">
+      <h2 id="experience"><span>Engineering &amp; Research Experience</span></h2><div class="rule" aria-hidden="true"><i></i></div>
+      <ol class="jobs">
+        <li><time>May 2026 – Aug 2026</time><h3>Software Engineer Intern</h3><p class="org">DS2 | Niceville, FL</p><p>Engineered cloud-native web apps using .NET Framework, React, and Azure Web Apps within an Agile/Scrum environment. Configured CI/CD deployment pipelines using Azure DevOps and managed Azure SQL backend databases.</p></li>
+        <li><time>Sep 2025 – Present</time><h3>Research Assistant</h3><p class="org">ASSIST Lab (Florida Tech) | Melbourne, FL</p><p>Quantify out-of-distribution shifts across automotive and aerospace datasets to evaluate model robustness. Develop training-free compression methods for neural networks and apply formal verification to the compressed models. Model high-assurance architectures in AADL + AGREE, and lead training for students in safety-critical modeling.</p></li>
+        <li><time>Apr 2020 – Present</time><h3>Software Developer / Freelance Contractor</h3><p class="org">Self-Employed | Remote</p><p>Architect full-stack solutions using Python, React, Next.js, Node.js, and Supabase. Engineered real-time data-streaming applications (RTSP/WebSocket) and optical character recognition (OCR) engines.</p></li>
+        <li><time>May 2024 – Aug 2024</time><h3>3D Printer Technician</h3><p class="org">Navarre 3D Printing | Navarre, FL</p><p>Diagnosed/repaired hardware and compiled custom Klipper firmware to optimize print speeds, movement accuracy, and thermal control.</p></li>
+        <li><time>Jun 2020 – Dec 2023</time><h3>Director of Autonomous UAV Development</h3><p class="org">Drone Team Challenge | Fort Walton Beach, FL</p><p>Designed and taught curriculum on Python flight automation, fiducial tracking, and autonomous drone swarms for 500+ students.</p></li>
+      </ol>
+    </div></section>
+    <section class="s"><div class="wrap">
+      <h2 id="skills"><span>Technical Skills &amp; Expertise</span></h2><div class="rule" aria-hidden="true"><i></i></div>
+      <div class="grid">
+        <div class="card"><h3>Languages</h3><ul class="tags"><li>Python</li><li>C++</li><li>C</li><li>Java</li><li>TypeScript</li><li>JavaScript</li><li>Rust</li><li>SQL</li></ul></div>
+        <div class="card"><h3>Frameworks</h3><ul class="tags"><li>PyTorch</li><li>React.js</li><li>Next.js</li><li>Node.js</li><li>.NET Framework</li><li>Flask</li><li>REST APIs</li></ul></div>
+        <div class="card"><h3>Cloud, Security &amp; Infra</h3><ul class="tags"><li>Azure DevOps</li><li>Azure Web Apps</li><li>Azure SQL</li><li>Docker</li><li>GitHub Actions</li><li>Vercel</li><li>Supabase</li><li>Redis</li><li>Cloudflare R2</li><li>Cloudflare Turnstile</li><li>Cloudflare Registrar</li><li>Cloudflare Analytics</li><li>Resend</li></ul></div>
+        <div class="card"><h3>Tools &amp; Hardware</h3><ul class="tags"><li>Linux / SLURM</li><li>Soar</li><li>UAV Systems</li><li>AADL + AGREE</li><li>Klipper Firmware</li><li>Monaco Editor</li><li>Fusion 360 / Inventor</li><li>WebSocket</li><li>RTSP</li></ul></div>
       </div>
-      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Alexander Doyle</h1>
-      <p class="text-xl text-primary font-semibold">Computer Science & Computational Math @ Florida Tech</p>
-      <p class="py-4 text-base-content/80 max-w-2xl text-center leading-relaxed">
-        Software engineer and researcher working on trustworthy, efficient, and verifiable AI for autonomous and aerospace systems.
-      </p>
-      
-      <!-- Key Stats -->
-      <div class="stats stats-vertical sm:stats-horizontal shadow bg-base-100 my-4">
-        <div class="stat">
-          <div class="stat-title">GPA</div>
-          <div class="stat-value text-primary">4.00</div>
-          <div class="stat-desc">80 Earned Credits</div>
-        </div>
-        <div class="stat">
-          <div class="stat-title">Education</div>
-          <div class="stat-value text-lg">B.S. Computer Science</div>
-          <div class="stat-desc">Florida Institute of Technology</div>
-        </div>
-        <div class="stat">
-          <div class="stat-title">Graduation</div>
-          <div class="stat-value text-lg">Expected May 2029</div>
-          <div class="stat-desc">Dean's List / Phi Eta Sigma</div>
-        </div>
+    </div></section>
+    <section class="s alt"><div class="wrap">
+      <h2 id="projects"><span>More Technical Projects</span></h2><div class="rule" aria-hidden="true"><i></i></div>
+      <div class="grid projects">
+        <article class="card"><h3>SysMod Studio</h3><p class="stack">Electron • React • TypeScript</p><p>Desktop app that helps FIRST Robotics teams model their robot, check its wiring, and export starter robot code and AADL. Created and lead-developed with contributors.</p><div class="actions"><a class="btn" href="https://github.com/Suave101/SysMod" target="_blank" rel="noopener" aria-label="SysMod Studio: Code">Code</a><a class="btn" href="https://sysmod-studio.readthedocs.io/en/latest/" target="_blank" rel="noopener" aria-label="SysMod Studio: Docs">Docs</a></div></article>
+        <article class="card"><h3>Rusty-Soar</h3><p class="stack">Rust • Kani • Cognitive Architecture</p><p>A Rust port of the Soar cognitive architecture, built so that properties of agents can be formally proven. In active development; proofs are in progress.</p><div class="actions"><a class="btn" href="https://github.com/Suave101/Rusty-Soar" target="_blank" rel="noopener" aria-label="Rusty-Soar: Code">Code</a></div></article>
+        <article class="card"><h3>WOSATE</h3><p class="stack">JavaScript • AADL • Z3</p><p>An AADL workbench that runs entirely in the browser, with a language server, editable diagrams, and AGREE analysis. Built with the ASSIST Lab.</p><div class="actions"><a class="btn" href="https://suave101.github.io/WOSATE/" target="_blank" rel="noopener" aria-label="WOSATE: Open app">Open app</a><a class="btn" href="https://github.com/Suave101/WOSATE" target="_blank" rel="noopener" aria-label="WOSATE: Code">Code</a></div></article>
+        <article class="card"><h3>Pumping Llama</h3><p class="stack">TypeScript • Automata Theory • Education</p><p>An interactive automata theory textbook. Labs respond to a wrong answer with a string that proves it wrong.</p><div class="actions"><a class="btn" href="https://pumping-llama.vercel.app" target="_blank" rel="noopener" aria-label="Pumping Llama: Open app">Open app</a><a class="btn" href="https://github.com/Suave101/PumpingLlama" target="_blank" rel="noopener" aria-label="Pumping Llama: Code">Code</a></div></article>
+        <article class="card"><h3>Distribution Shift Lane Perception</h3><p class="stack">PyTorch • Computer Vision • Python</p><p>A deep learning framework at the ASSIST Lab that benchmarks autonomous vehicle perception models against out-of-distribution shifts.</p><div class="actions"><a class="btn" href="https://github.com/Suave101/Distribution-Shift-Lane-Perception" target="_blank" rel="noopener" aria-label="Distribution Shift Lane Perception: Code">Code</a></div></article>
       </div>
-
-      <div class="flex gap-4 mt-4">
-        <a href="#projects" class="btn btn-primary">View Projects</a>
-        <a href="mailto:ADoyle2025@my.fit.edu" class="btn btn-outline">Get in Touch</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience Section -->
-  <section id="experience" class="max-w-5xl mx-auto px-4 py-16">
-    <h2 class="text-3xl font-bold text-center mb-12">Engineering & Research Experience</h2>
-    
-    <ul class="timeline timeline-snap-icon max-md:timeline-compact timeline-vertical">
-      <!-- DS2 -->
-      <li>
-        <div class="timeline-middle">
-          <span class="badge badge-primary p-1"><i data-lucide="briefcase" class="w-4 h-4"></i></span>
-        </div>
-        <div class="timeline-start md:text-end mb-10 md:px-4">
-          <time class="font-mono italic text-sm opacity-70">May 2026 – Aug 2026</time>
-          <div class="text-lg font-bold">Software Engineer Intern</div>
-          <div class="text-sm text-primary font-semibold">DS2 | Niceville, FL</div>
-          <p class="mt-2 text-sm text-base-content/80">
-            Engineered cloud-native web apps using .NET Framework, React, and Azure Web Apps within an Agile/Scrum environment. Configured CI/CD deployment pipelines using Azure DevOps and managed Azure SQL backend databases.
-          </p>
-        </div>
-        <hr class="bg-primary" />
-      </li>
-
-      <!-- ASSIST Lab -->
-      <li>
-        <hr class="bg-primary" />
-        <div class="timeline-middle">
-          <span class="badge badge-primary p-1"><i data-lucide="flask-conical" class="w-4 h-4"></i></span>
-        </div>
-        <div class="timeline-end mb-10 md:px-4">
-          <time class="font-mono italic text-sm opacity-70">Sep 2025 – Present</time>
-          <div class="text-lg font-bold">Research Assistant</div>
-          <div class="text-sm text-primary font-semibold">ASSIST Lab (Florida Tech) | Melbourne, FL</div>
-          <p class="mt-2 text-sm text-base-content/80">
-            Quantify out-of-distribution shifts across automotive and aerospace datasets to evaluate model robustness. Develop training-free compression methods for neural networks and apply formal verification to the compressed models. Model high-assurance architectures in AADL + AGREE, and lead training for students in safety-critical modeling.
-          </p>
-        </div>
-        <hr class="bg-primary" />
-      </li>
-
-      <!-- Freelance Contractor -->
-      <li>
-        <hr class="bg-primary" />
-        <div class="timeline-middle">
-          <span class="badge badge-primary p-1"><i data-lucide="code-2" class="w-4 h-4"></i></span>
-        </div>
-        <div class="timeline-start md:text-end mb-10 md:px-4">
-          <time class="font-mono italic text-sm opacity-70">Apr 2020 – Present</time>
-          <div class="text-lg font-bold">Software Developer / Freelance Contractor</div>
-          <div class="text-sm text-primary font-semibold">Self-Employed | Remote</div>
-          <p class="mt-2 text-sm text-base-content/80">
-            Architect full-stack solutions using Python, React, Next.js, Node.js, and Supabase. Engineered real-time data-streaming applications (RTSP/WebSocket) and optical character recognition (OCR) engines.
-          </p>
-        </div>
-        <hr class="bg-primary" />
-      </li>
-
-      <!-- 3D Printer Technician -->
-      <li>
-        <hr class="bg-primary" />
-        <div class="timeline-middle">
-          <span class="badge badge-primary p-1"><i data-lucide="cpu" class="w-4 h-4"></i></span>
-        </div>
-        <div class="timeline-end mb-10 md:px-4">
-          <time class="font-mono italic text-sm opacity-70">May 2024 – Aug 2024</time>
-          <div class="text-lg font-bold">3D Printer Technician</div>
-          <div class="text-sm text-primary font-semibold">Navarre 3D Printing | Navarre, FL</div>
-          <p class="mt-2 text-sm text-base-content/80">
-            Diagnosed/repaired hardware and compiled custom Klipper firmware to optimize print speeds, movement accuracy, and thermal control.
-          </p>
-        </div>
-        <hr class="bg-primary" />
-      </li>
-
-      <!-- Drone Team Challenge -->
-      <li>
-        <hr class="bg-primary" />
-        <div class="timeline-middle">
-          <span class="badge badge-primary p-1"><i data-lucide="navigation" class="w-4 h-4"></i></span>
-        </div>
-        <div class="timeline-start md:text-end mb-10 md:px-4">
-          <time class="font-mono italic text-sm opacity-70">Jun 2020 – Dec 2023</time>
-          <div class="text-lg font-bold">Director of Autonomous UAV Development</div>
-          <div class="text-sm text-primary font-semibold">Drone Team Challenge | Fort Walton Beach, FL</div>
-          <p class="mt-2 text-sm text-base-content/80">
-            Designed and taught curriculum on Python flight automation, fiducial tracking, and autonomous drone swarms for 500+ students.
-          </p>
-        </div>
-      </li>
-    </ul>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="bg-base-200 py-16">
-    <div class="max-w-5xl mx-auto px-4">
-      <h2 class="text-3xl font-bold text-center mb-10">Technical Skills & Expertise</h2>
-      
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <!-- Languages -->
-        <div class="card bg-base-100 shadow-md border border-base-300">
-          <div class="card-body">
-            <h3 class="card-title text-primary"><i data-lucide="code"></i> Languages</h3>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="badge badge-neutral">Python</span>
-              <span class="badge badge-neutral">C++</span>
-              <span class="badge badge-neutral">C</span>
-              <span class="badge badge-neutral">Java</span>
-              <span class="badge badge-neutral">TypeScript</span>
-              <span class="badge badge-neutral">JavaScript</span>
-              <span class="badge badge-neutral">Rust</span>
-              <span class="badge badge-neutral">SQL</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Frameworks -->
-        <div class="card bg-base-100 shadow-md border border-base-300">
-          <div class="card-body">
-            <h3 class="card-title text-primary"><i data-lucide="layers"></i> Frameworks</h3>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="badge badge-neutral">PyTorch</span>
-              <span class="badge badge-neutral">React.js</span>
-              <span class="badge badge-neutral">Next.js</span>
-              <span class="badge badge-neutral">Node.js</span>
-              <span class="badge badge-neutral">.NET Framework</span>
-              <span class="badge badge-neutral">Flask</span>
-              <span class="badge badge-neutral">REST APIs</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Cloud & DevOps -->
-        <div class="card bg-base-100 shadow-md border border-base-300">
-          <div class="card-body">
-            <h3 class="card-title text-primary"><i data-lucide="cloud"></i> Cloud & DevOps</h3>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="badge badge-neutral">Azure DevOps</span>
-              <span class="badge badge-neutral">Azure Web Apps</span>
-              <span class="badge badge-neutral">Azure SQL</span>
-              <span class="badge badge-neutral">Docker</span>
-              <span class="badge badge-neutral">GitHub Actions</span>
-              <span class="badge badge-neutral">Vercel</span>
-              <span class="badge badge-neutral">Supabase</span>
-              <span class="badge badge-neutral">Redis</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Tools & Embedded -->
-        <div class="card bg-base-100 shadow-md border border-base-300">
-          <div class="card-body">
-            <h3 class="card-title text-primary"><i data-lucide="wrench"></i> Tools & Hardware</h3>
-            <div class="flex flex-wrap gap-2 mt-2">
-              <span class="badge badge-neutral">Linux / SLURM</span>
-              <span class="badge badge-neutral">Soar</span>
-              <span class="badge badge-neutral">UAV Systems</span>
-              <span class="badge badge-neutral">AADL + AGREE</span>
-              <span class="badge badge-neutral">Klipper Firmware</span>
-              <span class="badge badge-neutral">Monaco Editor</span>
-              <span class="badge badge-neutral">Fusion 360 / Inventor</span>
-              <span class="badge badge-neutral">WebSocket</span>
-              <span class="badge badge-neutral">RTSP</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Featured Projects -->
-  <section id="projects" class="max-w-5xl mx-auto px-4 py-16">
-    <h2 class="text-3xl font-bold text-center mb-10">Featured Technical Projects</h2>
-    
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-      <div class="card bg-base-100 shadow-xl border border-base-200">
-        <div class="card-body">
-          <h3 class="card-title text-lg font-bold">SysMod Studio</h3>
-          <p class="text-xs text-primary font-mono mb-2 grow-0">Electron • React • TypeScript</p>
-          <p class="text-sm text-base-content/80">Desktop app that helps FIRST Robotics teams model their robot, check its wiring, and export starter robot code and AADL. Created and lead-developed with contributors.</p>
-          <div class="card-actions mt-4">
-            <a href="https://github.com/Suave101/SysMod" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="SysMod Studio: Code">Code</a>
-            <a href="https://sysmod-studio.readthedocs.io/en/latest/" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="SysMod Studio: Docs">Docs</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="card bg-base-100 shadow-xl border border-base-200">
-        <div class="card-body">
-          <h3 class="card-title text-lg font-bold">Rusty-Soar</h3>
-          <p class="text-xs text-primary font-mono mb-2 grow-0">Rust • Kani • Cognitive Architecture</p>
-          <p class="text-sm text-base-content/80">A Rust port of the Soar cognitive architecture, built so that properties of agents can be formally proven. In active development; proofs are in progress.</p>
-          <div class="card-actions mt-4">
-            <a href="https://github.com/Suave101/Rusty-Soar" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="Rusty-Soar: Code">Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="card bg-base-100 shadow-xl border border-base-200">
-        <div class="card-body">
-          <h3 class="card-title text-lg font-bold">WOSATE</h3>
-          <p class="text-xs text-primary font-mono mb-2 grow-0">JavaScript • AADL • Z3</p>
-          <p class="text-sm text-base-content/80">An AADL workbench that runs entirely in the browser, with a language server, editable diagrams, and AGREE analysis. Built with the ASSIST Lab.</p>
-          <div class="card-actions mt-4">
-            <a href="https://suave101.github.io/WOSATE/" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="WOSATE: Open app">Open app</a>
-            <a href="https://github.com/Suave101/WOSATE" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="WOSATE: Code">Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="card bg-base-100 shadow-xl border border-base-200">
-        <div class="card-body">
-          <h3 class="card-title text-lg font-bold">Pumping Llama</h3>
-          <p class="text-xs text-primary font-mono mb-2 grow-0">TypeScript • Automata Theory • Education</p>
-          <p class="text-sm text-base-content/80">An interactive automata theory textbook. Labs respond to a wrong answer with a string that proves it wrong.</p>
-          <div class="card-actions mt-4">
-            <a href="https://pumping-llama.vercel.app" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="Pumping Llama: Open app">Open app</a>
-            <a href="https://github.com/Suave101/PumpingLlama" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="Pumping Llama: Code">Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="card bg-base-100 shadow-xl border border-base-200">
-        <div class="card-body">
-          <h3 class="card-title text-lg font-bold">Distribution Shift Lane Perception</h3>
-          <p class="text-xs text-primary font-mono mb-2 grow-0">PyTorch • Computer Vision • Python</p>
-          <p class="text-sm text-base-content/80">A deep learning framework at the ASSIST Lab that benchmarks autonomous vehicle perception models against out-of-distribution shifts.</p>
-          <div class="card-actions mt-4">
-            <a href="https://github.com/Suave101/Distribution-Shift-Lane-Perception" target="_blank" rel="noopener" class="btn btn-sm btn-outline btn-primary" aria-label="Distribution Shift Lane Perception: Code">Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="card bg-base-100 shadow-xl border border-base-200">
-        <div class="card-body">
-          <h3 class="card-title text-lg font-bold">Phalanx</h3>
-          <p class="text-xs text-primary font-mono mb-2 grow-0">Next.js • TypeScript • Supabase</p>
-          <p class="text-sm text-base-content/80">Browser-based 3D design software for marching bands, with webcam motion capture. In closed beta since December 2026.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer footer-center p-10 bg-base-100 text-base-content rounded border-t border-base-300">
-    <div class="grid grid-flow-col gap-4">
-      <a href="#about" class="link link-hover">About</a>
-      <a href="#experience" class="link link-hover">Experience</a>
-      <a href="#skills" class="link link-hover">Skills</a>
-      <a href="#projects" class="link link-hover">Projects</a>
-    </div>
-    <div>
-      <div class="grid grid-flow-col gap-4">
-        <a href="https://github.com/Suave101" target="_blank" class="btn btn-ghost btn-circle">
-          <i data-lucide="github"></i>
-        </a>
-        <a href="https://linkedin.com/in/AlexanderDoyle29" target="_blank" class="btn btn-ghost btn-circle">
-          <i data-lucide="linkedin"></i>
-        </a>
-        <a href="mailto:ADoyle2025@my.fit.edu" class="btn btn-ghost btn-circle">
-          <i data-lucide="mail"></i>
-        </a>
-      </div>
-    </div>
-    <div>
-      <p>Alexander Doyle • Melbourne, FL • (850) 461-8034</p>
-    </div>
-  </footer>
-
-  <script>
-    lucide.createIcons();
-  </script>
+    </div></section>
+  </main>
+  <footer id="contact"><div class="wrap">
+    <div class="actions"><a class="btn" href="https://github.com/Suave101" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://linkedin.com/in/AlexanderDoyle29" target="_blank" rel="noopener">LinkedIn</a></div>
+    <p>Alexander Doyle • Melbourne, FL • (850) 461-8034</p>
+  </div></footer>
 </body>
 </html>
